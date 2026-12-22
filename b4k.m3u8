@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:3
+
+#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1280x720,NAME="HD"
+https://d12xh5ppj9sxwj.cloudfront.net/BEIN4KHDR2/tracks-v1a1/mono.json?token=ced4de72f1fdfc21131336539fdcfd08&ip=156.199.168.161
